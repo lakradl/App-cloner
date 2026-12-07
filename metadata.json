@@ -1,0 +1,6 @@
+{
+  "name": "PrismClone",
+  "description": "Independent Android app cloner with on-device APK manifest rewriting, split-APK support, APK Signature Scheme v2 signing, and multi-instance clone management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

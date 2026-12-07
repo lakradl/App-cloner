@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">PrismClone</string>
+    <string name="nav_clones">Clones</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_engine">Engine</string>
+    <string name="vault_title">Clone Vault</string>
+    <string name="vault_subtitle">Isolated Android Sandbox Instances</string>
+    <string name="apps_title">Installed Apps</string>
+    <string name="apps_subtitle">Select any supported app to clone</string>
+    <string name="engine_title">Cloning Engine</string>
+    <string name="engine_subtitle">APK Rewriter, v2 Signer &amp; Diagnostics</string>
+    <string name="action_clone_app">Clone App</string>
+    <string name="action_launch">Launch</string>
+    <string name="action_install">Install</string>
+    <string name="action_manage">Manage</string>
+    <string name="action_export_apk">Export APK</string>
+    <string name="action_app_settings">Storage &amp; Info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="action_delete_record">Remove</string>
+    <string name="empty_vault_title">No Cloned Instances Yet</string>
+    <string name="empty_vault_desc">Clone any installed app as many times as you need. Every clone runs in its own Android package sandbox with separate storage, settings, and logins.</string>
+    <string name="empty_vault_cta">Browse Installed Apps</string>
+    <string name="cd_vault_illustration">Isometric parallel app containers illustration</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="cd_search">Search applications</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_refresh">Refresh app status</string>
+    <string name="cd_close">Close</string>
+</resources>
